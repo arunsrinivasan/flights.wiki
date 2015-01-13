@@ -6,4 +6,4 @@ In addition, it contains functions for generating flights that departed from NYC
 
 The [README](https://github.com/arunsrinivasan/flights/blob/master/README.md) file and the function man pages should be sufficient to use these functions.
 
-I'd also like to add functions to automate generate `weather` reports for any set of airports for a given year, and use it to generate weather reports for these reports for 2014. Then along with `flights` and `weather delay` data sets, it should provide enough to play with.
+I'd also like to add functions to automate generate `weather` reports for any set of airports for a given year, and use it to generate weather reports for 2014. Along with `flights` and `weather delay` data sets, it should provide enough to play with.
